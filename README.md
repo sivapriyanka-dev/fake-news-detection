@@ -139,3 +139,14 @@ jupyter lab
 - Deploy with Streamlit
 - Try Naive Bayes / Random Forest
 - Use advanced NLP models (BERT)
+
+---
+
+## 👩‍💻 Author
+
+**Siva Priyanka M**
+
+- GitHub: https://github.com/sivapriyanka-dev
+- LinkedIn: YOUR_LINKEDIN_URL
+
+Passionate about Machine Learning, NLP, and building real-world AI projects 🚀
