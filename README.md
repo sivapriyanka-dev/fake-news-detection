@@ -144,9 +144,8 @@ jupyter lab
 
 ## 👩‍💻 Author
 
-**Siva Priyanka M**
+**Siva Priyanka**
 
 - GitHub: https://github.com/sivapriyanka-dev
-- LinkedIn: YOUR_LINKEDIN_URL
 
 Passionate about Machine Learning, NLP, and building real-world AI projects 🚀
